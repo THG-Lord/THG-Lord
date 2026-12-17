@@ -1,5 +1,5 @@
 # 💫 About Me:
-👋 Hi, I'm Lucky Raut<br><br>🎓 First-year B.E. student in Artificial Intelligence & Machine Learning  <br>🏫 Savitribai Phule Pune University, India<br>💡 Passionate about Artificial Intelligence and modern technology.<br>🌱 Currently learning Python, AI/ML concepts, and problem solving.<br><br>🧠 Interests:<br>• Artificial Intelligence & Machine Learning  <br>• Python Programming  <br>• Automation  <br><br>🎯 Goal: Become a skilled AI/ML engineer and build innovative AI solutions.<br>⚡ Fun fact: I enjoy experimenting with AI tools and learning new technologies.
+👋 Hi, I'm Lucky Raut<br><br>🎓 Second-year B.E. student in Artificial Intelligence & Machine Learning  <br>🏫 Savitribai Phule Pune University, India<br>💡 Passionate about Artificial Intelligence and modern technology.<br>🌱 Currently learning Python, AI/ML concepts, and problem solving.<br><br>🧠 Interests:<br>• Artificial Intelligence & Machine Learning  <br>• Python Programming  <br>• Automation  <br><br>🎯 Goal: Become a skilled AI/ML engineer and build innovative AI solutions.<br>⚡ Fun fact: I enjoy experimenting with AI tools and learning new technologies.
 
 
 ## 🌐 Socials:
